@@ -1,6 +1,6 @@
 # vue-tmdb
 
-This template should help get you started developing with Vue 3 in Vite.
+Aplicación web para buscar y explorar películas utilizando la API de TMDB (The Movie Database), desarrollada con Vue 3, Vite y pnpm.
 
 ## Recommended IDE Setup
 
